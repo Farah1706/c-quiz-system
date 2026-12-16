@@ -1,0 +1,71 @@
+NETWORK|EASY|What does DHCP do?|1|Protects the network from viruses|Assigns IP addresses automatically|Translates domain names to IP addresses|Routes packets between networks|Think about how PCs get IPs automatically.|DHCP automatically assigns IP configuration (IP, mask, gateway, DNS) to devices.
+NETWORK|EASY|Which of the following is a Layer 2 device?|1|Router|Switch|Firewall|Modem|Layer 2 uses MAC addresses to forward frames.|A switch operates at OSI Layer 2.
+NETWORK|EASY|What is the function of a DNS server?|2|Assign IP addresses|Filter packets|Translate domain names into IP addresses|Encrypt network traffic|Think: google.com → IP.|DNS translates domain names into IP addresses.
+NETWORK|EASY|What is the purpose of a default gateway?|3|To store names|To block traffic|To connect only inside LAN|To allow communication outside the LAN|It is usually the router IP.|The default gateway forwards traffic to networks outside the LAN.
+NETWORK|EASY|What does the "ping" command test?|1|Hard drive speed|Network connectivity|Password strength|Screen refresh rate|Think ICMP echo.|Ping checks basic network connectivity.
+
+NETWORK|MEDIUM|Which port type carries traffic for multiple VLANs?|1|Access|Trunk|Routed|Hybrid|Think switch-to-switch link.|Trunk ports carry multiple VLANs with tagging.
+NETWORK|MEDIUM|Why might a PC receive an APIPA address (169.254.x.x)?|2|Wrong mask|DNS failure|DHCP unreachable|Wrong default gateway|APIPA appears when DHCP fails.|APIPA is used when the PC cannot reach a DHCP server.
+NETWORK|MEDIUM|At which layers do we focus on data instead of delivery details?|2|Layer 1-2|Layer 3|Layer 4+|Layers 5-7|Upper layers deal with meaning, not delivery.|Layer 4 and above focus more on the data itself.
+NETWORK|MEDIUM|Which is an invalid IP for hosts?|1|172.16.4.10|127.0.5.1|10.10.45.22|192.168.1.100|Think loopback.|127.x.x.x is reserved for loopback.
+NETWORK|MEDIUM|Which is an invalid subnet mask?|3|255.255.255.0|255.255.255.128|255.255.255.224|255.255.255.127|Masks must be contiguous.|255.255.255.127 is not a valid mask.
+
+NETWORK|HARD|Main purpose of EtherChannel?|0|Combine multiple links into one logical link|Encrypt frames|Prevent switching loops|Convert Ethernet to wireless|Think: more bandwidth + redundancy.|EtherChannel bundles multiple links for redundancy and more throughput.
+NETWORK|HARD|Which protocol adds VLAN tags to Ethernet frames?|3|802.11|ARP|ICMP|802.1Q|Think Ethernet VLAN tagging.|802.1Q is used for VLAN tagging.
+NETWORK|HARD|How do routers make routing decisions?|1|Using MAC tables|Based on destination IP and routing table|Based on signal strength|Based on source port|Routers = Layer 3.|Routers consult the routing table and use the destination IP.
+NETWORK|HARD|Purpose of STP?|1|Increase speed|Prevent switching loops|Convert broadcast to unicast|Assign VLANs automatically|Think broadcast storms.|STP prevents Layer 2 loops.
+NETWORK|HARD|Which IP range is link-local (APIPA)?|2|10.0.0.0/8|127.0.0.0/8|169.254.0.0/16|172.16.0.0/12|Same as above APIPA.|169.254.0.0–169.254.255.255 is link-local.
+
+MPL|EASY|Which is a low-level programming language?|2|Python|Java|Assembly|Swift|Think machine-like.|Assembly is low-level.
+MPL|EASY|What is source code?|1|Machine code|Human-written code|Backup file|Program output|What programmers write.|Source code is human-written code.
+MPL|EASY|What is a runtime error?|1|Compiler error|Error while running|Typo|Missing semicolon|Occurs after program starts.|Runtime errors occur during execution.
+MPL|EASY|Which is a programming paradigm?|2|Encapsulation|Compilation|OOP|Debugging|Paradigm = style.|OOP is a programming paradigm.
+MPL|EASY|What does a compiler do?|1|Translates line-by-line|Translates entire program before execution|Fixes logic errors|Reads user input|Compare with interpreter.|Compilers translate entire programs before execution.
+
+MPL|MEDIUM|Which language supports multiple paradigms?|2|HTML|Haskell|Python|SQL|Think flexible language.|Python supports OOP, procedural, and functional programming.
+MPL|MEDIUM|Which is TRUE about functional programming?|0|Avoids state changes|Requires classes|Depends on loops|Not used today|Functional → immutable.|Functional programming avoids mutable state.
+MPL|MEDIUM|What is a non-terminal in BNF?|1|Symbol with no expansion|Symbol expanded into others|Appears only at end|Used for comments|Left side of rules.|Non-terminals can be expanded.
+MPL|MEDIUM|Main role of exception handling?|1|Speed up execution|Handle runtime errors|Remove bugs|Prevent syntax errors|Try/catch.|Exception handling manages runtime errors.
+MPL|MEDIUM|Which is a higher-order function?|2|Returns int|Calls itself|Takes a function as input|Cannot return values|Functions as data.|Higher-order = takes/returns functions.
+
+MPL|HARD|Which creates aliasing?|1|int a=b|int* p=&x|int y=x+1|malloc pointer|Two names same memory.|p and x refer to same memory.
+MPL|HARD|If a function in C receives the ADDRESS of a variable using the & operator, how does this affect the original variable?|3|The function receives a copy and cannot change the original variable.|The original variable always stays the same regardless of what the function does.|The function may change the original variable only if it's global.|The function can directly modify the original variable through the pointer.|Using & sends the value's memory address, not a copy.|Passing &x gives the function access to modify x directly.
+MPL|HARD|Why is short-circuit unsafe with side effects?|0|May skip needed side effect|Forces evaluation|Hides type errors|Unpredictable order|Skipped expression = skipped effect.|Short-circuit may skip the only action causing a needed effect.
+MPL|HARD|Which is NOT referentially transparent?|2|x+5|x*2|x+rand()|x-1|Same input → same output.|rand() breaks transparency.
+MPL|HARD|Which needs explicit cast?|2|int→float|float→double|float→int|double→long double|Think loss of info.|float→int loses decimals.
+
+AI|EASY|Model for image recognition?|0|CNN|DFS|BFS|SQL|Deep learning.|CNNs are used for image tasks.
+AI|EASY|Most common AI language?|0|Python|HTML|CSS|PHP|Think TensorFlow.|Python dominates AI.
+AI|EASY|Learning using labeled examples?|1|Compilation|Machine Learning|Data mining|Debugging|Training with labels.|Supervised ML uses labeled data.
+AI|EASY|Which focuses on human language?|0|NLP|CNN|SQL|IoT|Chatbots.|NLP handles language.
+AI|EASY|NOT a machine learning category?|3|Supervised|Unsupervised|Reinforcement|Visualization|Classic triad.|Visualization is not ML.
+
+AI|MEDIUM|Fastest when heuristic is good?|2|UCS|A*|Greedy Best-First|DFS|Chases promising states.|Greedy Best-First can be fastest with strong heuristics.
+AI|MEDIUM|Why “naïve” in Naïve Bayes?|1|No noise|Features independent|Probs equal|No parameters|Key assumption.|NB assumes independence of features.
+AI|MEDIUM|Intelligent agent definition?|2|Random|Store data|Perceives environment + acts|Fixed rules|Perceive–decide–act.|Agents choose actions toward a goal.
+AI|MEDIUM|Which inspired by neurons?|1|SVM|Neural networks|Dynamic programming|HMM|Brain-like.|Neural networks mimic biological neurons.
+AI|MEDIUM|What does evaluation function measure?|1|Tree depth|How promising a node is|Edges in graph|Hardware speed|Heuristic guidance.|Evaluation estimates how good a node/state is.
+
+AI|HARD|Why AC-3 alone may fail?|1|Always complete|Only removes inconsistent local values|Always empties domains|Replaces backtracking|Local vs global.|AC-3 enforces only local consistency.
+AI|HARD|MRV minimizes what?|1|Branching factor|Domain size of most constrained|Num constraints|Total cost|Pick smallest domain.|MRV chooses variable with fewest legal values.
+AI|HARD|What does unification do?|1|Check identical|Find substitutions that make expressions identical|Convert to propositional|Find contradictions|Match with variables.|Unification finds substitutions.
+AI|HARD|Forward vs backward chaining?|1|Forward starts from goals|Forward uses facts; backward uses goal|Backward ignores rules|Both random|Facts→new facts vs goal→facts.|Forward uses facts; backward works from query.
+AI|HARD|What is F1 score?|2|TP/predicted|TP/actual|Harmonic mean of precision and recall|Average accuracy+precision|Balance precision & recall.|F1 is harmonic mean of precision & recall.
+
+SE_SAD|EASY|First SDLC phase?|1|Design|Planning|Testing|Deployment|Start of SDLC.|Planning is first.
+SE_SAD|EASY|Which shows data movement?|1|Use case|DFD|ERD|Activity diagram|Processes + flows.|DFD shows data movement.
+SE_SAD|EASY|Stick figure in use-case?|1|Class|Actor|System|Database|External user.|Actor = person/system interacting.
+SE_SAD|EASY|Functional requirement?|2|Response time|User count|Login|Security rules|Function of system.|Login = functional.
+SE_SAD|EASY|Most linear SDLC model?|1|Spiral|Waterfall|Incremental|Agile|Sequential.|Waterfall is linear.
+
+SE_SAD|MEDIUM|Which is ambiguous requirement?|2|1.5 sec load|Password reset|User-friendly|Support 10k users|Not measurable.|User-friendly = ambiguous.
+SE_SAD|MEDIUM|Which feasibility checks organizational fit?|3|Technical|Schedule|Economic|Operational|Day-to-day use.|Operational feasibility checks organization & people.
+SE_SAD|MEDIUM|Example of external output?|2|Debug messages|Internal logs|Printed invoice|Error reports|Given to customers.|Invoice = external.
+SE_SAD|MEDIUM|Meaning of «include» in use-case?|0|Base always calls included|Included runs only if fail|Parallel|Specialization|Mandatory reuse.|Include = always executed.
+SE_SAD|MEDIUM|Primary focus of BPA?|0|How work is done now|DB indexing|Hardware capacity|UI readability|AS-IS processes.|BPA studies current workflows.
+
+SE_SAD|HARD|Validation vs verification scenario?|3|Check syntax|Check design consistency|Check modules follow specs|System meets real user needs|Build right product vs build product right.|Validation = meeting user needs.
+SE_SAD|HARD|Common ERP challenge?|3|More accuracy|Dashboard integration|Rewrite databases|Organizational resistance|User resistance.|ERP often causes workflow change resistance.
+SE_SAD|HARD|In Fishbone, what do the bones represent?|0|Categories of potential causes grouped under major factor groups|Possible solutions by impact|Requirement categories|Symptoms|Causes of problem.|Fishbone bones represent categories of potential causes.
+SE_SAD|HARD|Which output violates HCI principle?|2|Good KPI dashboard|Summary totals|Hiding critical warnings in collapsible sections|Logical grouping|Visibility is violated.|Hiding warnings violates HCI principles.
+SE_SAD|HARD|Primary goal of BPM?|0|Continuous monitoring & optimization|Keep processes same|Describe AS-IS|Automate everything|Ongoing improvement.|BPM aims at continuous improvement.
